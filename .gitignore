@@ -1,0 +1,22 @@
+# 编译产物
+build/
+*.o
+*.so
+*.a
+
+# 临时文件
+*.tmp
+*.temp
+
+# 编辑器文件
+*.swp
+*.swo
+*~
+
+# IDE文件
+.vscode/
+.idea/
+
+# 系统文件
+.DS_Store
+Thumbs.db
